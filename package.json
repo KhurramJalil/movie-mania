@@ -17,7 +17,7 @@
     "@testing-library/user-event": "^13.5.0",
     "axios": "^1.20.0",
     "gh-pages": "^5.0.0",
-    "minimatch": "^10.2.4",
+    "minimatch": "^11.0.10",
     "next": "^16.4.3",
     "qs": "^6.16.0",
     "react": "18.3.1",
